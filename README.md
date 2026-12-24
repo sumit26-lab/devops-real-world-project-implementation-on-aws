@@ -1,6 +1,3 @@
-# [Ultimate DevOps Real-World Project Implementation AWS Cloud - 55+ Hands-On Demos](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-
-[![100-Day Milestone](images/100-day-milestone.png "100-Day Milestone: 4,772+ Students, 1 Million+ Minutes of Learning")](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
 
 ---
 
@@ -12,49 +9,8 @@
 - Helm Deployments for 5 Microservices
 - AWS Services Integration (RDS, DynamoDB, ElastiCache, SQS)
 
-### Coming Soon (Free Updates)
-- **Section 22:** Gateway API (Kubernetes-native ingress, the future of routing)
-- **Section 23:** Istio Service Mesh (traffic management, mTLS, observability)
-
-> **[Enroll Now](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)** | 21 Sections | 55+ Demos | 4.72 Star Rating
-
----
-
-## [What are we going to learn?](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-![What are we going to learn?](./images//00_00_DevOps_Course_Introduction.png)
-
----
-## [Course Details](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-- **Title:** [Ultimate DevOps Real-World Project Implementation AWS Cloud](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-- **Sub Title:** ALL-IN-ONE: DevOps Implementation - Docker, Kubernetes (AWS EKS), Terraform, CI/CD (GitHub Actions, ArgoCD), Helm, OTEL
-- **Demos:** 55+ Hands-On Practical Demonstrations
-
----
-## [Course Architecture Diagrams](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-
-All course concepts are explained with **interactive diagrams** (no PowerPoint slides). You can access them at below link
-
-**[Browse All Course Diagrams →](https://stacksimplify.github.io/course-image-previews/courses/aws-devops/)**
-
-- Visual explanations for every concept
-- Architecture flows and component interactions
-- Step-by-step process diagrams
-
----
-
-## [Course CICD Section-21 GitHub Repo](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-
-Section-21 is a **DevOps CICD** section which has a dedicated repo for implementing GitOps Pipeline. The below is the link for that GitHub Repository
-
-**[Section-21: DevOps CICD GitHub Repository: aws-devops-github-actions-ecr-argocd3 →](https://github.com/stacksimplify/aws-devops-github-actions-ecr-argocd3)**
-
-- Contains [GitHub Actions Workflow YAML File](https://github.com/stacksimplify/aws-devops-github-actions-ecr-argocd3/tree/main/.github/workflows)
-- Contains [Retail Store Application Source Code](https://github.com/stacksimplify/aws-devops-github-actions-ecr-argocd3/tree/main/src)
-- Contains other supporting files
 
 
----
-## [Course Modules - 55+ Hands-On Demos](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
 
 ### **Section 1: Project Overview**
 **Module-01:** Complete Retail Store Microservices Architecture
@@ -326,7 +282,7 @@ Section-21 is a **DevOps CICD** section which has a dedicated repo for implement
 
 ---
 
-## [DevOps Technologies & Tools Covered](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
+
 
 ### **1. Docker & Containerization**
    - Docker installation, commands, and lifecycle management
@@ -403,7 +359,7 @@ Section-21 is a **DevOps CICD** section which has a dedicated repo for implement
 
 ---
 
-## [What will students learn in your course?](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
+
 
 ### **🎯 Course Overview**
 
@@ -701,7 +657,6 @@ This comprehensive AWS DevOps course teaches **20 core competencies** through **
 
 ---
 
-## [Who is this course for?](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
 
 ### **Perfect For:**
 - **DevOps Engineers** wanting to master modern tools (Docker, Kubernetes, Terraform, CI/CD) on AWS
@@ -741,13 +696,10 @@ This comprehensive AWS DevOps course teaches **20 core competencies** through **
 
 ---
 
-## [GitHub Repository](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-- **Main Repository:** [devops-real-world-project-implementation-on-aws](https://github.com/stacksimplify/devops-real-world-project-implementation-on-aws)
-- **Important:** Please FORK this repository to follow along and make your own changes during the course
-
+##
 ---
 
-## [Each of my courses comes with](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
+##
 - ✅ **55+ Hands-On Practical Demos** - Step-by-step implementations
 - ✅ **Real-World Project** - Production-grade retail store microservices
 - ✅ **Architecture Diagrams** - Visual explanations for every concept
@@ -761,64 +713,3 @@ This comprehensive AWS DevOps course teaches **20 core competencies** through **
 
 ---
 
-## My Other Courses (383,000+ Students, 23 Courses)
-
-> All courses available at [stacksimplify.com/courses](https://stacksimplify.com/courses/)
-
-### AWS Courses
-
-| Course |
-|--------|
-| [AWS EKS Kubernetes Masterclass](https://stacksimplify.com/courses/aws-eks-masterclass/) |
-| [AWS VPC Transit Gateway](https://stacksimplify.com/courses/aws-vpc-transit-gateway/) |
-| [Terraform on AWS with SRE and IaC DevOps](https://stacksimplify.com/courses/terraform-on-aws-sre/) |
-| [Terraform on AWS EKS Kubernetes IaC SRE](https://stacksimplify.com/courses/terraform-aws-eks/) |
-| [HashiCorp Certified: Terraform Associate (AWS)](https://stacksimplify.com/courses/hashicorp-terraform-associate-aws/) |
-| [AWS CloudFormation Simplified](https://stacksimplify.com/courses/aws-cloudformation/) |
-| [AWS Fargate and ECS Masterclass](https://stacksimplify.com/courses/aws-fargate-ecs/) |
-| [AWS CodePipeline CI/CD](https://stacksimplify.com/courses/aws-codepipeline/) |
-| [AWS Elastic Beanstalk Master Class](https://stacksimplify.com/courses/aws-elastic-beanstalk/) |
-| [Ultimate DevOps Real-World Project on AWS](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/) |
-
-### Azure Courses
-
-| Course |
-|--------|
-| [Azure Kubernetes Service with Azure DevOps and Terraform](https://stacksimplify.com/courses/azure-aks-devops-terraform/) |
-| [Terraform on Azure with IaC DevOps SRE](https://stacksimplify.com/courses/terraform-on-azure/) |
-| [Azure HashiCorp Certified: Terraform Associate](https://stacksimplify.com/courses/hashicorp-terraform-associate-azure/) |
-| [Azure Kubernetes Service AGIC Ingress](https://stacksimplify.com/courses/azure-aks-agic/) |
-
-### GCP Courses
-
-| Course |
-|--------|
-| [GCP Google Kubernetes Engine GKE with DevOps](https://stacksimplify.com/courses/gcp-gke-kubernetes/) |
-| [GCP Associate Cloud Engineer Certification](https://stacksimplify.com/courses/gcp-associate-cloud-engineer/) |
-| [GCP Terraform on Google Cloud](https://stacksimplify.com/courses/gcp-terraform/) |
-| [GCP GKE Terraform on Google Kubernetes Engine](https://stacksimplify.com/courses/gcp-gke-terraform/) |
-
-### DevOps and General
-
-| Course |
-|--------|
-| [Helm Masterclass: 50 Practical Demos](https://stacksimplify.com/courses/helm-masterclass/) |
-| [Docker in a Weekend: 40 Practical Demos](https://stacksimplify.com/courses/docker-weekend/) |
-| [Python for Absolute Beginners: From Zero to Real Projects](https://stacksimplify.com/courses/python-for-absolute-beginners/) |
-| [Machine Learning End-to-End: Credit Card Fraud Detection](https://stacksimplify.com/courses/machine-learning-end-to-end-credit-card-fraud-detection/) |
-
----
-
-## Instructor Profile
-- [Kalyan Reddy Daida - StackSimplify](https://stacksimplify.com/about/)
-
----
-
-## Connect with Me
-- [YouTube - Cloud & DevOps Tutorials](https://www.youtube.com/@stacksimplify)
-- [LinkedIn - Kalyan Reddy](https://www.linkedin.com/in/kalyan-reddy/)
-- [GitHub - StackSimplify](https://github.com/stacksimplify)
-
----
-
-**Ready to master DevOps on AWS? [Enroll now!](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)** 🚀
